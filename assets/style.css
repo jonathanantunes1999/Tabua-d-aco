@@ -371,7 +371,7 @@ a{color:inherit;text-decoration:none}
 .mcat__soon{color:var(--ink-soft);font-size:.92rem;line-height:1.5;margin-top:8px}
 
 /* cartões de categoria distribuídos em 2 colunas (tipo jornal, sem buracos) */
-.menu__grid{column-count:2;column-gap:clamp(24px,3vw,40px);animation:fade .5s ease}
+.menu__grid{column-count:1;max-width:760px;margin-inline:auto;animation:fade .5s ease}
 /* animação: ao trocar de separador, a ementa "sai" do traço e desenrola-se para baixo */
 @keyframes menureveal{
   0%{clip-path:inset(0 0 100% 0);opacity:0;transform:translateY(-44px)}
