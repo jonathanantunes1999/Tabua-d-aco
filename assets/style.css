@@ -672,7 +672,7 @@ a{color:inherit;text-decoration:none}
 .findus__addr{color:var(--ink-soft);margin:14px auto 30px;max-width:56ch}
 .findus__addr a{color:var(--brown-deep);text-decoration:underline;text-underline-offset:3px}
 .findus__map{max-width:900px;margin:0 auto;aspect-ratio:16/7}
-.findus__link{margin-top:18px}
+.findus__directions{margin-top:22px}
 @media(max-width:640px){.findus__map{aspect-ratio:4/3}}
 /* a coluna do restaurante é bem mais curta que a timeline do chefe:
    centra-la verticalmente em vez de deixar um vazio só por baixo */
