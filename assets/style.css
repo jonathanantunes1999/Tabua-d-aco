@@ -466,18 +466,18 @@ a{color:inherit;text-decoration:none}
 .hours-line span:last-child{font-family:var(--mono);font-size:.8rem;color:var(--ink-soft)}
 .hours-line.closed span:last-child{color:var(--steel)}
 
-.resform{background:var(--espresso);color:var(--cream);border-radius:16px;padding:clamp(26px,4vw,44px)}
-.resform h3{font-family:var(--display);font-weight:300;font-size:1.6rem;margin-bottom:6px}
-.resform p{color:rgba(246,241,231,.66);font-size:.92rem;margin-bottom:24px}
+.resform{background:var(--cream-2);color:var(--ink);border:1px solid var(--steel-line);border-radius:16px;padding:clamp(26px,4vw,44px)}
+.resform h3{font-family:var(--display);font-weight:400;font-size:1.6rem;margin-bottom:6px;color:var(--brown-deep)}
+.resform p{color:var(--ink-soft);font-size:.92rem;margin-bottom:24px}
 .field{margin-bottom:16px}
-.field label{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,241,231,.6);margin-bottom:7px}
+.field label{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-bottom:7px}
 .field input,.field textarea,.field select{
-  width:100%;background:rgba(246,241,231,.06);border:1px solid rgba(246,241,231,.18);border-radius:9px;
-  padding:13px 14px;color:var(--cream);font-family:var(--sans);font-size:.95rem;transition:border-color .25s,background .25s;
+  width:100%;background:var(--white);border:1px solid var(--steel-line);border-radius:9px;
+  padding:13px 14px;color:var(--ink);font-family:var(--sans);font-size:.95rem;transition:border-color .25s,background .25s;
 }
-.field input::placeholder,.field textarea::placeholder{color:rgba(246,241,231,.35)}
-.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--gold);background:rgba(246,241,231,.1)}
-.field select option{background:var(--espresso)}
+.field input::placeholder,.field textarea::placeholder{color:var(--steel)}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--gold)}
+.field select option{background:var(--white)}
 .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .resform .btn{width:100%;justify-content:center;margin-top:6px}
 
