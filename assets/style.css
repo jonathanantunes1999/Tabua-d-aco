@@ -216,15 +216,17 @@ a{color:inherit;text-decoration:none}
 
 /* pontos */
 .hero__dots{
-  position:absolute;left:0;right:0;bottom:28px;z-index:3;
-  display:flex;justify-content:center;gap:11px;
+  position:absolute;left:0;right:0;bottom:12px;z-index:3;
+  display:flex;justify-content:center;gap:2px;
 }
+/* alvo de toque maior (36px) à volta do pontinho visual (9px), para facilitar no telemóvel */
 .dot{
-  width:9px;height:9px;border-radius:50%;border:0;cursor:pointer;padding:0;
-  background:rgba(255,255,255,.4);transition:background .25s,transform .25s;
+  width:36px;height:36px;border-radius:50%;border:0;cursor:pointer;padding:0;
+  background:none;display:flex;align-items:center;justify-content:center;
 }
-.dot:hover{background:rgba(255,255,255,.7)}
-.dot.active{background:var(--white);transform:scale(1.2)}
+.dot::after{content:"";width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.4);transition:background .25s,transform .25s}
+.dot:hover::after{background:rgba(255,255,255,.7)}
+.dot.active::after{background:var(--white);transform:scale(1.2)}
 
 /* ============ SECÇÕES ============ */
 .section{padding:clamp(80px,11vw,140px) var(--pad)}
@@ -303,16 +305,15 @@ a{color:inherit;text-decoration:none}
 
 /* CHEFE */
 .chef{
-  position:relative;background:var(--espresso);color:var(--cream);
+  position:relative;background:var(--cream-2);color:var(--ink);
   padding:clamp(80px,11vw,140px) var(--pad);overflow:hidden;
 }
-.chef__glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 90% at 85% 110%,rgba(231,168,30,.28),transparent 70%);animation:ember 6s ease-in-out infinite alternate}
-@keyframes ember{from{opacity:.75}to{opacity:1}}
+.chef__glow{display:none}
 .chef__wrap{
   position:relative;z-index:1;max-width:var(--wrap);margin:0 auto;
   display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:clamp(34px,5vw,70px);align-items:start;
 }
-.chef__photo{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -28px rgba(0,0,0,.6);border:1px solid rgba(246,241,231,.14)}
+.chef__photo{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 24px 50px -28px rgba(43,36,29,.3);border:1px solid var(--steel-line)}
 .chef__photo img{width:100%;height:100%;object-fit:cover;display:block}
 .chef__photo figcaption{
   position:absolute;left:16px;right:16px;bottom:14px;color:#fff;
@@ -322,27 +323,27 @@ a{color:inherit;text-decoration:none}
 .chef__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55))}
 .chef__content{display:flex;flex-direction:column;gap:clamp(30px,4vw,48px)}
 .chef__content .chef__timeline{margin-top:0}
-.eyebrow--dark{color:var(--gold-soft)}
-.eyebrow--dark .rule{background:rgba(246,241,231,.25)}
-.h2--light{color:var(--cream)}
-.h2--light .accent{color:var(--gold-soft)}
+.chef .eyebrow--dark{color:var(--brown)}
+.chef .eyebrow--dark .rule{background:var(--steel-line)}
+.chef .h2--light{color:var(--ink)}
+.chef .h2--light .accent{color:var(--gold)}
 .chef__lead{
   font-family:var(--display);font-weight:300;font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.44;
-  color:var(--cream);margin:24px 0 22px;
+  color:var(--ink);margin:24px 0 22px;
 }
-.chef__intro p{color:rgba(246,241,231,.72);margin-bottom:16px;max-width:54ch}
+.chef__intro p{color:var(--ink-soft);margin-bottom:16px;max-width:54ch}
 
 .chef__timeline{list-style:none;margin-top:8px;counter-reset:none}
 .chef__timeline li{
   display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:baseline;
-  padding:20px 0;border-bottom:1px solid rgba(246,241,231,.14);position:relative;
+  padding:20px 0;border-bottom:1px solid var(--steel-line);position:relative;
 }
-.chef__timeline li:first-child{border-top:1px solid rgba(246,241,231,.14)}
+.chef__timeline li:first-child{border-top:1px solid var(--steel-line)}
 .tl__year{
-  font-family:var(--mono);font-weight:700;font-size:.9rem;color:var(--gold);
+  font-family:var(--mono);font-weight:700;font-size:.9rem;color:var(--brown-deep);
   letter-spacing:.06em;min-width:52px;
 }
-.tl__what{color:rgba(246,241,231,.85);font-size:.96rem;line-height:1.5}
+.tl__what{color:var(--ink-soft);font-size:.96rem;line-height:1.5}
 
 /* MENU */
 .menu{background:var(--cream-2)}
@@ -675,7 +676,14 @@ a{color:inherit;text-decoration:none}
 /* faixa "Reconhecido por" usada nas restantes páginas (antes do rodapé) */
 .trustband{background:var(--cream);padding:clamp(46px,6vw,72px) var(--pad);border-top:1px solid var(--steel-line)}
 .trustband .awardwall{border-top:0;padding-top:0;margin-top:0}
-@media(max-width:900px){.awards__cols{grid-template-columns:1fr;gap:38px}.awardwall__row{gap:30px}}
+/* a coluna do restaurante é bem mais curta que a timeline do chefe:
+   centra-la verticalmente em vez de deixar um vazio só por baixo */
+.awards__cols .awardcol:first-child{align-self:center}
+@media(max-width:900px){
+  .awards__cols{grid-template-columns:1fr;gap:38px}
+  .awards__cols .awardcol:first-child{align-self:start}
+  .awardwall__row{gap:30px}
+}
 
 /* REVIEWS */
 .reviews{background:var(--cream)}
@@ -696,19 +704,23 @@ a{color:inherit;text-decoration:none}
 @media(max-width:900px){.reviews__grid{grid-template-columns:1fr}}
 
 /* CHEFE — destaque na página inicial */
-.cheffeat{position:relative;background:var(--espresso);color:var(--cream);padding:clamp(64px,9vw,120px) var(--pad);overflow:hidden}
-.cheffeat__glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(55% 90% at 12% 0%,rgba(231,168,30,.22),transparent 70%)}
+.cheffeat{position:relative;background:var(--cream-2);color:var(--ink);padding:clamp(64px,9vw,120px) var(--pad);overflow:hidden}
+.cheffeat__glow{display:none}
 .cheffeat__wrap{
   position:relative;z-index:1;max-width:var(--wrap);margin:0 auto;
   display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:clamp(32px,5vw,72px);align-items:center;
 }
-.cheffeat__photo{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -28px rgba(0,0,0,.6);border:1px solid rgba(246,241,231,.14)}
+.cheffeat__photo{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 24px 50px -28px rgba(43,36,29,.3);border:1px solid var(--steel-line)}
 .cheffeat__photo img{width:100%;height:100%;object-fit:cover;display:block}
 .cheffeat__photo figcaption{position:absolute;left:16px;right:16px;bottom:14px;color:#fff;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 12px rgba(0,0,0,.7)}
 .cheffeat__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55))}
-.cheffeat__lead{font-family:var(--display);font-weight:300;font-size:clamp(1.2rem,2vw,1.6rem);line-height:1.42;color:var(--cream);margin:22px 0;max-width:54ch}
+.cheffeat .eyebrow--dark{color:var(--brown)}
+.cheffeat .eyebrow--dark .rule{background:var(--steel-line)}
+.cheffeat .h2--light{color:var(--ink)}
+.cheffeat .h2--light .accent{color:var(--gold)}
+.cheffeat__lead{font-family:var(--display);font-weight:300;font-size:clamp(1.2rem,2vw,1.6rem);line-height:1.42;color:var(--ink);margin:22px 0;max-width:54ch}
 .cheffeat__tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
-.cheffeat__tags span{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-soft);border:1px solid rgba(231,168,30,.4);border-radius:100px;padding:8px 15px}
+.cheffeat__tags span{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brown-deep);border:1px solid rgba(124,78,62,.35);border-radius:100px;padding:8px 15px}
 @media(max-width:900px){
   .cheffeat__wrap{grid-template-columns:1fr}
   .cheffeat__photo{max-width:320px;margin-inline:auto;width:100%}

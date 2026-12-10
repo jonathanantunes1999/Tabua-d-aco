@@ -112,6 +112,8 @@
   dots.forEach(function(d){d.addEventListener('click',function(){go(+d.dataset.go);start();});});
   hero.addEventListener('mouseenter',stop);
   hero.addEventListener('mouseleave',start);
+  hero.addEventListener('focusin',stop);
+  hero.addEventListener('focusout',function(e){if(!hero.contains(e.relatedTarget))start();});
 
   /* deslizar com o dedo */
   var x0=null;
