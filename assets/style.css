@@ -668,11 +668,12 @@ a{color:inherit;text-decoration:none}
 .trustband{background:var(--cream);padding:clamp(46px,6vw,72px) var(--pad);border-top:1px solid var(--steel-line)}
 .trustband .awardwall{border-top:0;padding-top:0;margin-top:0}
 /* "Como chegar" na homepage — para quem abre no telemóvel não ter de ir aos Contactos só para ver o mapa */
-.findus{background:var(--cream-2);border-top:1px solid var(--steel-line);text-align:center}
-.findus__addr{color:var(--ink-soft);margin:14px auto 30px;max-width:56ch}
+.findus{background:var(--cream-2);border-top:1px solid var(--steel-line)}
+.findus__title{max-width:18ch}
+.findus__addr{color:var(--ink-soft);margin:14px 0 30px;font-size:1.05rem;line-height:1.6}
 .findus__addr a{color:var(--brown-deep);text-decoration:underline;text-underline-offset:3px}
-.findus__map{max-width:900px;margin:0 auto;aspect-ratio:16/7}
-.findus__directions{margin-top:22px}
+.findus__map{max-width:1040px;aspect-ratio:16/7}
+.findus__directions{margin-top:24px}
 @media(max-width:640px){.findus__map{aspect-ratio:4/3}}
 /* a coluna do restaurante é bem mais curta que a timeline do chefe:
    centra-la verticalmente em vez de deixar um vazio só por baixo */
