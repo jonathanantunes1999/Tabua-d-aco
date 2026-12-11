@@ -170,7 +170,7 @@
       ri=next;
       revPages[ri].classList.add('active');
     }
-    function revStart(){if(!reduce){revStop();revTimer=setInterval(function(){revGo(ri+1);},6500);}}
+    function revStart(){if(!reduce){revStop();revTimer=setInterval(function(){revGo(ri+1);},3000);}}
     function revStop(){if(revTimer){clearInterval(revTimer);revTimer=null;}}
     revCarousel.addEventListener('mouseenter',revStop);
     revCarousel.addEventListener('mouseleave',revStart);
