@@ -161,13 +161,14 @@
   var revTrack=document.getElementById('reviewsTrack');
   if(revTrack){
     var revPages=revTrack.querySelectorAll('.reviews__page');
-    var revCounter=document.getElementById('revCountCurrent');
     var revCarousel=document.querySelector('.reviews__carousel');
     var ri=0, revTimer=null;
     function revGo(n){
-      ri=(n+revPages.length)%revPages.length;
-      revTrack.style.transform='translateX(-'+(ri*100)+'%)';
-      if(revCounter)revCounter.textContent=String(ri+1).padStart(2,'0');
+      var next=(n+revPages.length)%revPages.length;
+      if(next===ri)return;
+      revPages[ri].classList.remove('active');
+      ri=next;
+      revPages[ri].classList.add('active');
     }
     function revStart(){if(!reduce){revStop();revTimer=setInterval(function(){revGo(ri+1);},6500);}}
     function revStop(){if(revTimer){clearInterval(revTimer);revTimer=null;}}
