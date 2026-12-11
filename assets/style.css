@@ -463,7 +463,7 @@ a{color:inherit;text-decoration:none}
 .hours-line.today span:first-child{font-weight:600;color:var(--brown-deep)}
 .hours-today{
   font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;
-  background:var(--gold);color:var(--espresso);border-radius:5px;padding:2px 7px;
+  color:var(--brown-deep);border:1px solid rgba(124,78,62,.35);border-radius:5px;padding:2px 7px;
 }
 .hours-today[hidden]{display:none}
 
