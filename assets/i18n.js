@@ -58,6 +58,9 @@
       aw2_p:"Awarded on the basis of reviews from those who have sat at our table.",
       /* ementa */
       cat_entradas:"Starters", cat_chef:"Chef's suggestions", cat_special:"House speciality",
+      menu_chef_eyebrow:"Chef's Choice",
+      menu_chef_cat:"Chef's Menu", menu_chef_row:"Chef's Menu <span class='mrow__note'>(2 people)</span>",
+      menu_chef_desc:"Mixed starters · Codfish with cornbread crumble · Lamb chops with crushed potatoes and salad · Dessert · Chef's vinho verde",
       cat_fish:"Fish", cat_meat:"Meat", cat_pasta:"Pasta", cat_veg:"Vegetarian", cat_kids:"Kids' menu", cat_desserts:"Desserts",
       cat_red_res:"Douro · Red Reserva", cat_red:"Douro · Red", cat_white_res:"Douro · White Reserva",
       cat_rose:"Douro · Rosé", cat_sparkling:"Sparkling", cat_port:"Port wine", cat_house_wine:"House wine", cat_drinks:"Drinks",
@@ -168,6 +171,9 @@
       aw2_p:"Verliehen auf Grundlage der Bewertungen jener, die bereits bei uns zu Tisch saßen.",
       /* ementa */
       cat_entradas:"Vorspeisen", cat_chef:"Empfehlungen des Chefs", cat_special:"Spezialität des Hauses",
+      menu_chef_eyebrow:"Wahl des Chefs",
+      menu_chef_cat:"Menü des Chefs", menu_chef_row:"Menü des Chefs <span class='mrow__note'>(2 Personen)</span>",
+      menu_chef_desc:"Gemischte Vorspeisen · Kabeljau mit Maisbrotkruste · Lammkoteletts mit zerdrückten Kartoffeln und Salat · Dessert · Vinho Verde des Chefs",
       cat_fish:"Fisch", cat_meat:"Fleisch", cat_pasta:"Pasta", cat_veg:"Vegetarisch", cat_kids:"Kindermenü", cat_desserts:"Nachspeisen",
       cat_red_res:"Douro · Rotwein Reserva", cat_red:"Douro · Rotwein", cat_white_res:"Douro · Weißwein Reserva",
       cat_rose:"Douro · Rosé", cat_sparkling:"Schaumwein", cat_port:"Portwein", cat_house_wine:"Hauswein", cat_drinks:"Getränke",
@@ -277,6 +283,9 @@
       aw2_p:"Otorgado a partir de las reseñas de quienes ya se han sentado a la mesa.",
       /* ementa */
       cat_entradas:"Entrantes", cat_chef:"Sugerencias del chef", cat_special:"Especialidad de la casa",
+      menu_chef_eyebrow:"Elección del Chef",
+      menu_chef_cat:"Menú del Chef", menu_chef_row:"Menú del Chef <span class='mrow__note'>(2 personas)</span>",
+      menu_chef_desc:"Entrantes variados · Bacalao con migas de pan de maíz · Costillas de cordero con patatas machacadas y ensalada · Postre · Vinho verde del chef",
       cat_fish:"Pescado", cat_meat:"Carne", cat_pasta:"Pasta", cat_veg:"Vegetariano", cat_kids:"Menú infantil", cat_desserts:"Postres",
       cat_red_res:"Duero · Tinto Reserva", cat_red:"Duero · Tinto", cat_white_res:"Duero · Blanco Reserva",
       cat_rose:"Duero · Rosado", cat_sparkling:"Espumoso", cat_port:"Vino de Oporto", cat_house_wine:"Vino de la casa", cat_drinks:"Bebidas",
@@ -386,6 +395,9 @@
       aw2_p:"Décerné sur la base des avis de ceux qui se sont déjà attablés chez nous.",
       /* ementa */
       cat_entradas:"Entrées", cat_chef:"Suggestions du chef", cat_special:"Spécialité de la maison",
+      menu_chef_eyebrow:"Choix du Chef",
+      menu_chef_cat:"Menu du Chef", menu_chef_row:"Menu du Chef <span class='mrow__note'>(2 personnes)</span>",
+      menu_chef_desc:"Entrées mixtes · Morue à la farine de maïs grillée · Côtelettes d'agneau avec pommes de terre écrasées et salade · Dessert · Vinho verde du chef",
       cat_fish:"Poisson", cat_meat:"Viande", cat_pasta:"Pâtes", cat_veg:"Végétarien", cat_kids:"Menu enfants", cat_desserts:"Desserts",
       cat_red_res:"Douro · Rouge Reserva", cat_red:"Douro · Rouge", cat_white_res:"Douro · Blanc Reserva",
       cat_rose:"Douro · Rosé", cat_sparkling:"Mousseux", cat_port:"Vin de Porto", cat_house_wine:"Vin de la maison", cat_drinks:"Boissons",
