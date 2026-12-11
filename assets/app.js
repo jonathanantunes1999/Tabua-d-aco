@@ -162,22 +162,28 @@
   if(revTrack){
     var revPages=revTrack.querySelectorAll('.reviews__page');
     var revCounter=document.getElementById('revCountCurrent');
-    var ri=0;
+    var revCarousel=document.querySelector('.reviews__carousel');
+    var ri=0, revTimer=null;
     function revGo(n){
       ri=(n+revPages.length)%revPages.length;
       revTrack.style.transform='translateX(-'+(ri*100)+'%)';
       if(revCounter)revCounter.textContent=String(ri+1).padStart(2,'0');
     }
-    document.getElementById('revPrev').addEventListener('click',function(){revGo(ri-1);});
-    document.getElementById('revNext').addEventListener('click',function(){revGo(ri+1);});
+    function revStart(){if(!reduce){revStop();revTimer=setInterval(function(){revGo(ri+1);},6500);}}
+    function revStop(){if(revTimer){clearInterval(revTimer);revTimer=null;}}
+    revCarousel.addEventListener('mouseenter',revStop);
+    revCarousel.addEventListener('mouseleave',revStart);
+    revCarousel.addEventListener('focusin',revStop);
+    revCarousel.addEventListener('focusout',function(e){if(!revCarousel.contains(e.relatedTarget))revStart();});
     var rx0=null;
     revTrack.addEventListener('touchstart',function(e){rx0=e.touches[0].clientX;},{passive:true});
     revTrack.addEventListener('touchend',function(e){
       if(rx0===null)return;
       var dx=e.changedTouches[0].clientX-rx0;
-      if(Math.abs(dx)>50)revGo(dx<0?ri+1:ri-1);
+      if(Math.abs(dx)>50){revGo(dx<0?ri+1:ri-1);revStart();}
       rx0=null;
     });
+    revStart();
   }
 
   /* ---------- horário: destaca o dia de hoje ---------- */
