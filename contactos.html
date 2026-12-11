@@ -37,7 +37,7 @@
 <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
 <link rel="icon" href="assets/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="assets/style.css?v=23">
+<link rel="stylesheet" href="assets/style.css?v=24">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -207,11 +207,14 @@
           <span class="contact__ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
           <div style="flex:1">
             <span class="contact__k" data-i18n="c_hours">Horário</span>
-            <div class="contact__v" style="margin-top:4px">
-              <div class="hours-line"><span data-i18n="c_d1">Terça a Sexta</span><span>12h–15h · 19h–23h</span></div>
-              <div class="hours-line"><span data-i18n="c_d2">Sábado</span><span>12h–24h</span></div>
-              <div class="hours-line"><span data-i18n="c_d3">Domingo</span><span>12h–16h</span></div>
-              <div class="hours-line closed"><span data-i18n="c_d4">Segunda</span><span data-i18n="c_closed">Encerrado</span></div>
+            <div class="contact__v hours-list" id="hoursList" style="margin-top:4px">
+              <div class="hours-line closed" data-day="1"><span><span data-i18n="c_mon">Segunda</span><span class="hours-today" hidden data-i18n="c_today">Hoje</span></span><span data-i18n="c_closed">Encerrado</span></div>
+              <div class="hours-line" data-day="2"><span><span data-i18n="c_tue">Terça</span><span class="hours-today" hidden data-i18n="c_today">Hoje</span></span><span>12h–15h · 19h–23h</span></div>
+              <div class="hours-line" data-day="3"><span><span data-i18n="c_wed">Quarta</span><span class="hours-today" hidden data-i18n="c_today">Hoje</span></span><span>12h–15h · 19h–23h</span></div>
+              <div class="hours-line" data-day="4"><span><span data-i18n="c_thu">Quinta</span><span class="hours-today" hidden data-i18n="c_today">Hoje</span></span><span>12h–15h · 19h–23h</span></div>
+              <div class="hours-line" data-day="5"><span><span data-i18n="c_fri">Sexta</span><span class="hours-today" hidden data-i18n="c_today">Hoje</span></span><span>12h–15h · 19h–23h</span></div>
+              <div class="hours-line" data-day="6"><span><span data-i18n="c_sat">Sábado</span><span class="hours-today" hidden data-i18n="c_today">Hoje</span></span><span>12h–24h</span></div>
+              <div class="hours-line" data-day="0"><span><span data-i18n="c_sun">Domingo</span><span class="hours-today" hidden data-i18n="c_today">Hoje</span></span><span>12h–16h</span></div>
             </div>
           </div>
         </div>
@@ -328,7 +331,7 @@
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
-<script src="assets/i18n.js?v=7"></script>
-<script src="assets/app.js?v=6"></script>
+<script src="assets/i18n.js?v=8"></script>
+<script src="assets/app.js?v=7"></script>
 </body>
 </html>

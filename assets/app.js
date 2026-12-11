@@ -157,6 +157,17 @@
   },{threshold:.14,rootMargin:'0px 0px -40px 0px'});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 
+  /* ---------- horário: destaca o dia de hoje ---------- */
+  var hoursList=document.getElementById('hoursList');
+  if(hoursList){
+    var today=hoursList.querySelector('.hours-line[data-day="'+new Date().getDay()+'"]');
+    if(today){
+      today.classList.add('today');
+      var badge=today.querySelector('.hours-today');
+      if(badge)badge.hidden=false;
+    }
+  }
+
   /* ---------- marcas d'água: entram/saem sempre que a secção entra na vista (efeito "pull") ---------- */
   var wmIO=new IntersectionObserver(function(entries){
     entries.forEach(function(e){e.target.classList.toggle('in-view',e.isIntersecting);});
