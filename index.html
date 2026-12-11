@@ -37,7 +37,7 @@
 <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
 <link rel="icon" href="assets/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="assets/style.css?v=24">
+<link rel="stylesheet" href="assets/style.css?v=25">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -299,22 +299,55 @@
       <strong>4,5</strong> <span data-i18n="rev_summary">· Certificado de Excelência no TripAdvisor</span>
     </p>
 
-    <div class="reviews__grid">
-      <article class="review reveal">
-        <span class="review__stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg></span>
-        <p class="review__text">“O melhor restaurante de Tabuaço e da região do Douro.”</p>
-        <span class="review__src" data-i18n="rev_src">Avaliação · TripAdvisor</span>
-      </article>
-      <article class="review reveal">
-        <span class="review__stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg></span>
-        <p class="review__text">“Top Portuguese kitchen with an Austrian accent.”</p>
-        <span class="review__src" data-i18n="rev_src">Avaliação · TripAdvisor</span>
-      </article>
-      <article class="review reveal">
-        <span class="review__stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6.1L12 16.9 6.7 19.7l1.1-6.1L3.4 9.4l6-.8z"/></svg></span>
-        <p class="review__text">“Warm and friendly restaurant — Chef Thomas greets every table.”</p>
-        <span class="review__src" data-i18n="rev_src">Avaliação · TripAdvisor</span>
-      </article>
+    <div class="reviews__carousel">
+      <div class="reviews__track" id="reviewsTrack">
+        <div class="reviews__page">
+          <article class="review reveal">
+            <p class="review__text">“O melhor restaurante de Tabuaço e da região do Douro.”</p>
+            <p class="review__attr" data-i18n="rev_src">Avaliação <span class="review__src">· TripAdvisor</span></p>
+          </article>
+        </div>
+        <div class="reviews__page">
+          <article class="review reveal">
+            <p class="review__text">“Top Portuguese kitchen with an Austrian accent.”</p>
+            <p class="review__attr" data-i18n="rev_src">Avaliação <span class="review__src">· TripAdvisor</span></p>
+          </article>
+        </div>
+        <div class="reviews__page">
+          <article class="review reveal">
+            <p class="review__text">“Warm and friendly restaurant — Chef Thomas greets every table.”</p>
+            <p class="review__attr" data-i18n="rev_src">Avaliação <span class="review__src">· TripAdvisor</span></p>
+          </article>
+        </div>
+        <div class="reviews__page">
+          <article class="review reveal">
+            <p class="review__text">“Worth the detour on our way to Spain — the best food we've had in Portugal.”</p>
+            <p class="review__attr">Geraldine St-Jean <span class="review__src">· Google</span></p>
+          </article>
+        </div>
+        <div class="reviews__page">
+          <article class="review reveal">
+            <p class="review__text">“Amazing food, but even greater with the staff and owners.”</p>
+            <p class="review__attr">Luis Rodrigues <span class="review__src">· Google</span></p>
+          </article>
+        </div>
+        <div class="reviews__page">
+          <article class="review reveal">
+            <p class="review__text">“Every time we drive to the Douro Valley, we stop in for a wonderful meal!”</p>
+            <p class="review__attr">Mark Erle <span class="review__src">· Google</span></p>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews__nav">
+      <button class="reviews__arrow reviews__arrow--prev" id="revPrev" aria-label="Reviews anteriores">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <span class="reviews__count" id="revCount"><span id="revCountCurrent">01</span> / 06</span>
+      <button class="reviews__arrow reviews__arrow--next" id="revNext" aria-label="Reviews seguintes">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
     </div>
 
     <a href="https://www.tripadvisor.com/Restaurant_Review-g2368615-d3514501-Reviews-Tabua_D_aco-Tabuaco_Viseu_District_Northern_Portugal.html" target="_blank" rel="noopener" class="btn btn--gold reviews__cta">
@@ -395,7 +428,7 @@
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
-<script src="assets/i18n.js?v=8"></script>
-<script src="assets/app.js?v=7"></script>
+<script src="assets/i18n.js?v=9"></script>
+<script src="assets/app.js?v=8"></script>
 </body>
 </html>

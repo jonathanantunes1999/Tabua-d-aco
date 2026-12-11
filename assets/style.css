@@ -695,17 +695,34 @@ a{color:inherit;text-decoration:none}
 .reviews__summary strong{color:var(--brown-deep);font-weight:700}
 .review__stars{display:inline-flex;gap:2px;color:var(--gold)}
 .review__stars svg{width:18px;height:18px}
-.reviews__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.reviews__carousel{overflow:hidden;margin-top:48px}
+.reviews__track{display:flex;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.reviews__page{flex:0 0 100%;display:flex;justify-content:center;padding:0 10px}
 .review{
-  background:var(--white);border:1px solid var(--steel-line);border-radius:14px;
-  padding:28px 26px;display:flex;flex-direction:column;gap:16px;
-  transition:transform .3s ease,box-shadow .3s ease;
+  position:relative;max-width:640px;text-align:center;padding-top:30px;
+  display:flex;flex-direction:column;align-items:center;gap:22px;
 }
-.review:hover{transform:translateY(-4px);box-shadow:0 24px 46px -28px rgba(90,54,41,.4)}
-.review__text{font-family:var(--display);font-weight:300;font-size:1.18rem;line-height:1.42;color:var(--brown-deep);flex:1}
-.review__src{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
+.review::before{
+  content:"\201C";position:absolute;top:-16px;left:50%;transform:translateX(-50%);
+  font-family:Georgia,'Times New Roman',serif;font-size:4.6rem;line-height:1;
+  color:var(--gold);opacity:.55;pointer-events:none;
+}
+.review__text{font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.4;color:var(--brown-deep)}
+.review__attr{font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--brown-deep);font-weight:700}
+.review__src{font-weight:400;letter-spacing:.14em;text-transform:uppercase;font-size:.66rem;color:var(--steel);margin-left:3px}
+.reviews__nav{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:28px}
+.reviews__arrow{
+  width:32px;height:32px;border:none;background:none;cursor:pointer;flex:none;
+  color:var(--brown-deep);display:flex;align-items:center;justify-content:center;
+  transition:color .2s,transform .2s;
+}
+.reviews__arrow:hover{color:var(--gold)}
+.reviews__arrow--prev:hover{transform:translateX(-2px)}
+.reviews__arrow--next:hover{transform:translateX(2px)}
+.reviews__count{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--steel);min-width:52px;text-align:center}
+.reviews__count #revCountCurrent{color:var(--brown-deep);font-weight:700}
 .reviews__cta{margin-top:40px}
-@media(max-width:900px){.reviews__grid{grid-template-columns:1fr}}
+@media(max-width:900px){.reviews__page{grid-template-columns:1fr;row-gap:24px}}
 
 /* CHEFE — destaque na página inicial */
 .cheffeat{position:relative;background:var(--cream-2);color:var(--ink);padding:clamp(64px,9vw,120px) var(--pad);overflow:hidden}

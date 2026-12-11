@@ -157,6 +157,29 @@
   },{threshold:.14,rootMargin:'0px 0px -40px 0px'});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 
+  /* ---------- carrossel de reviews (TripAdvisor / Google) ---------- */
+  var revTrack=document.getElementById('reviewsTrack');
+  if(revTrack){
+    var revPages=revTrack.querySelectorAll('.reviews__page');
+    var revCounter=document.getElementById('revCountCurrent');
+    var ri=0;
+    function revGo(n){
+      ri=(n+revPages.length)%revPages.length;
+      revTrack.style.transform='translateX(-'+(ri*100)+'%)';
+      if(revCounter)revCounter.textContent=String(ri+1).padStart(2,'0');
+    }
+    document.getElementById('revPrev').addEventListener('click',function(){revGo(ri-1);});
+    document.getElementById('revNext').addEventListener('click',function(){revGo(ri+1);});
+    var rx0=null;
+    revTrack.addEventListener('touchstart',function(e){rx0=e.touches[0].clientX;},{passive:true});
+    revTrack.addEventListener('touchend',function(e){
+      if(rx0===null)return;
+      var dx=e.changedTouches[0].clientX-rx0;
+      if(Math.abs(dx)>50)revGo(dx<0?ri+1:ri-1);
+      rx0=null;
+    });
+  }
+
   /* ---------- horário: destaca o dia de hoje ---------- */
   var hoursList=document.getElementById('hoursList');
   if(hoursList){

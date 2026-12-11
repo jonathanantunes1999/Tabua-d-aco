@@ -98,7 +98,7 @@
       dsh_sumos:"Juices 1.5 L", dsh_agua15:"Water 1.5 L", dsh_fino:"Draught beer", dsh_agua:"Water", dsh_cerveja_mini:"Mini beer",
       dsh_vt750:"Red wine 750 ml", dsh_vb750:"White wine 750 ml", dsh_vt375:"Red wine 375 ml", dsh_vb375:"White wine 375 ml",
       /* reviews */
-      rev_eyebrow:"Reviews", rev_h2:"What guests say", rev_summary:"· Certificate of Excellence on TripAdvisor", rev_src:"Review · TripAdvisor", rev_cta:"Read more on TripAdvisor",
+      rev_eyebrow:"Reviews", rev_h2:"What guests say", rev_summary:"· Certificate of Excellence on TripAdvisor", rev_src:"Review <span class='review__src'>· TripAdvisor</span>", rev_cta:"Read more on TripAdvisor",
       /* chefe (destaque home) */
       chefh_lead:"From Tyrol to the Douro. The Austrian chef who makes Tábua d'Aço a table where the region meets Austria, Italy, Spain and Asia.",
       chefh_t1:"From Tyrol, Austria", chefh_t2:"Leading the kitchen since 2003", chefh_t3:"Tyrolean Week every year",
@@ -212,7 +212,7 @@
       dsh_sumos:"Säfte 1,5 L", dsh_agua15:"Wasser 1,5 L", dsh_fino:"Bier vom Fass", dsh_agua:"Wasser", dsh_cerveja_mini:"Kleines Bier",
       dsh_vt750:"Rotwein 750 ml", dsh_vb750:"Weißwein 750 ml", dsh_vt375:"Rotwein 375 ml", dsh_vb375:"Weißwein 375 ml",
       /* reviews */
-      rev_eyebrow:"Bewertungen", rev_h2:"Was Gäste sagen", rev_summary:"· Exzellenz-Zertifikat auf TripAdvisor", rev_src:"Bewertung · TripAdvisor", rev_cta:"Mehr auf TripAdvisor",
+      rev_eyebrow:"Bewertungen", rev_h2:"Was Gäste sagen", rev_summary:"· Exzellenz-Zertifikat auf TripAdvisor", rev_src:"Bewertung <span class='review__src'>· TripAdvisor</span>", rev_cta:"Mehr auf TripAdvisor",
       /* chefe (destaque home) */
       chefh_lead:"Von Tirol an den Douro. Der österreichische Küchenchef, der die Tábua d'Aço zu einem Tisch macht, an dem sich die Region mit Österreich, Italien, Spanien und Asien trifft.",
       chefh_t1:"Aus Tirol, Österreich", chefh_t2:"Leitet die Küche seit 2003", chefh_t3:"Tiroler Woche jedes Jahr",
@@ -325,7 +325,7 @@
       dsh_sumos:"Zumos 1,5 L", dsh_agua15:"Agua 1,5 L", dsh_fino:"Caña", dsh_agua:"Agua", dsh_cerveja_mini:"Cerveza mini",
       dsh_vt750:"Vino tinto 750 ml", dsh_vb750:"Vino blanco 750 ml", dsh_vt375:"Vino tinto 375 ml", dsh_vb375:"Vino blanco 375 ml",
       /* reviews */
-      rev_eyebrow:"Opiniones", rev_h2:"Lo que dicen de nosotros", rev_summary:"· Certificado de Excelencia en TripAdvisor", rev_src:"Opinión · TripAdvisor", rev_cta:"Leer más en TripAdvisor",
+      rev_eyebrow:"Opiniones", rev_h2:"Lo que dicen de nosotros", rev_summary:"· Certificado de Excelencia en TripAdvisor", rev_src:"Opinión <span class='review__src'>· TripAdvisor</span>", rev_cta:"Leer más en TripAdvisor",
       /* chefe (destaque home) */
       chefh_lead:"Del Tirol al Duero. El chef austríaco que hace de la Tábua d'Aço una mesa donde la región se cruza con Austria, Italia, España y Asia.",
       chefh_t1:"Del Tirol, Austria", chefh_t2:"Al frente de la cocina desde 2003", chefh_t3:"Semana Tirolesa cada año",
@@ -438,7 +438,7 @@
       dsh_sumos:"Jus 1,5 L", dsh_agua15:"Eau 1,5 L", dsh_fino:"Bière pression", dsh_agua:"Eau", dsh_cerveja_mini:"Petite bière",
       dsh_vt750:"Vin rouge 750 ml", dsh_vb750:"Vin blanc 750 ml", dsh_vt375:"Vin rouge 375 ml", dsh_vb375:"Vin blanc 375 ml",
       /* reviews */
-      rev_eyebrow:"Avis", rev_h2:"Ce que disent nos clients", rev_summary:"· Certificat d'Excellence sur TripAdvisor", rev_src:"Avis · TripAdvisor", rev_cta:"Lire plus sur TripAdvisor",
+      rev_eyebrow:"Avis", rev_h2:"Ce que disent nos clients", rev_summary:"· Certificat d'Excellence sur TripAdvisor", rev_src:"Avis <span class='review__src'>· TripAdvisor</span>", rev_cta:"Lire plus sur TripAdvisor",
       /* chefe (destaque home) */
       chefh_lead:"Du Tyrol au Douro. Le chef autrichien qui fait de la Tábua d'Aço une table où la région rencontre l'Autriche, l'Italie, l'Espagne et l'Asie.",
       chefh_t1:"Du Tyrol, Autriche", chefh_t2:"Aux commandes de la cuisine depuis 2003", chefh_t3:"Semaine Tyrolienne chaque année",
