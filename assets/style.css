@@ -51,6 +51,7 @@ a{color:inherit;text-decoration:none}
 /* página inicial: cabeçalho sobre a imagem (sem fundo); ao rolar surge a barra branca em vidro */
 .header--overlay{
   position:fixed;top:0;left:0;right:0;background:transparent;
+  backdrop-filter:none;-webkit-backdrop-filter:none;
   transition:background .35s ease,box-shadow .35s ease,backdrop-filter .35s ease;
 }
 .header--overlay.scrolled{
